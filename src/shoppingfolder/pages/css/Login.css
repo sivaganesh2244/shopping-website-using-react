@@ -1,0 +1,28 @@
+body{
+    background-color:white;
+}
+.container{
+     display: flex;
+   justify-content: center;
+   margin-top: 5%;
+
+}
+.login{
+    height: 60vh;
+    width: 30vw;
+    background-color: white;
+    box-shadow: 5px 5px 5px 5px black;
+}
+.head{
+    text-align: center;
+    font-size: 2rem;
+    padding: 10px;
+}
+.logbutton{
+    width: 40%;
+    margin: 20px;
+
+}
+.login{
+    padding: 40px;
+}

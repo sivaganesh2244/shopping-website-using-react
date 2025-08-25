@@ -72,18 +72,21 @@ input{
   height: 250px;
   width: 250px;
   margin: 20px;
+  box-shadow: 2px 2px 2px 2px black;
+  
 }
 .cardContainer{
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
+  
 }
 .womenContainer{
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
 }
 .beautyContainer{
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
 }
 .footer{
   height: 300px;
@@ -108,10 +111,11 @@ input{
 }
 button{
   height: 50px;
-  width: 100px;
+  width: 80px;
   border-radius: 10px;
   background-color: rgb(104, 4, 143);
   color: white;
+  margin: 5px;
 }
 .menImages h1{
   display: flex;
